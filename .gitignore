@@ -1,0 +1,18 @@
+﻿# dependencies
+/node_modules
+/cv-site-client/node_modules
+
+# build outputs
+/cv-site-client/dist
+/CvSite.API/bin
+/CvSite.API/obj
+/CvSite.Service/bin
+/CvSite.Service/obj
+
+# C# specific files
+*.dll
+*.exe
+*.pdb
+
+# User Secrets (חשוב מאוד לא להעלות את זה!)
+**/secrets.json
